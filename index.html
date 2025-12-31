@@ -2,91 +2,40 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Landing Page</title>
+  <title>Calculator</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<!-- HEADER -->
-<header class="navbar">
-  <h1>WebLearn</h1>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#features">Features</a>
-    <a href="courses.html">Courses</a>
-  </nav>
-</header>
+<div class="calculator">
+  <input type="text" id="display" readonly>
 
-<!-- HERO -->
-<section class="hero" id="home">
-  <h2>Learn Web Development</h2>
-  <p>From beginner to expert with a structured learning path.</p>
-  <a href="courses.html" class="btn">Get Started</a>
-</section>
+  <div class="buttons">
+    <button onclick="clearDisplay()">C</button>
+    <button onclick="appendValue('/')">÷</button>
+    <button onclick="appendValue('*')">×</button>
+    <button onclick="deleteLast()">⌫</button>
 
-<!-- FEATURES -->
-<section class="features" id="features">
-  <h2>Learning Journey</h2>
-  <div class="cards">
+    <button onclick="appendValue('7')">7</button>
+    <button onclick="appendValue('8')">8</button>
+    <button onclick="appendValue('9')">9</button>
+    <button onclick="appendValue('-')">−</button>
 
-    <div class="card">
-      <h3>Beginner</h3>
-      <p>Learn HTML, CSS, and basic webpage structure from scratch.</p>
-    </div>
+    <button onclick="appendValue('4')">4</button>
+    <button onclick="appendValue('5')">5</button>
+    <button onclick="appendValue('6')">6</button>
+    <button onclick="appendValue('+')">+</button>
 
-    <div class="card">
-      <h3>Intermediate</h3>
-      <p>Build responsive layouts and improve alignment and design skills.</p>
-    </div>
+    <button onclick="appendValue('1')">1</button>
+    <button onclick="appendValue('2')">2</button>
+    <button onclick="appendValue('3')">3</button>
+    <button class="equal" onclick="calculate()">=</button>
 
-    <div class="card">
-      <h3>Expert</h3>
-      <p>Create professional and user-friendly websites with advanced concepts.</p>
-    </div>
-
+    <button class="zero" onclick="appendValue('0')">0</button>
+    <button onclick="appendValue('.')">.</button>
+  </div>
 </div>
 
-
-  <h2>Why Choose WebLearn?</h2>
-
-  <div class="cards">
-    <div class="card">
-      <h3>Beginner to Expert</h3>
-      <p>Step-by-step learning path designed for all skill levels.</p>
-    </div>
-
-    <div class="card">
-      <h3>Responsive Design</h3>
-      <p>Learn to build websites that work on all screen sizes.</p>
-    </div>
-
-    <div class="card">
-      <h3>Hands-on Projects</h3>
-      <p>Practice with real-world projects to strengthen skills.</p>
-    </div>
-
-    <div class="card">
-      <h3>Structured Learning</h3>
-      <p>Well-organized curriculum for effective learning.</p>
-    </div>
-
-    <div class="card">
-      <h3>Career Oriented</h3>
-      <p>Skills focused on real industry requirements.</p>
-    </div>
-
-    <div class="card">
-      <h3>Community Support</h3>
-      <p>Learn together with peers and mentors.</p>
-    </div>
-  </div>
-</section>
-
-
-<!-- FOOTER -->
-<footer class="footer">
-  <p>© 2026 WebLearn. All rights reserved.</p>
-</footer>
-
+<script src="script.js"></script>
 </body>
 </html>
